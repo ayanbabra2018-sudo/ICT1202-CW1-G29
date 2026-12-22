@@ -1,0 +1,30 @@
+DESIGN DECISIONS - Day Group 29
+Case 29, Version E: Produce Buying
+GreenHarvest Farmers' Cooperative
+
+1. Business name: The brief gave a produce buyer or farmers'
+   cooperative as the client, so we created the name
+   GreenHarvest Farmers' Cooperative.
+
+2. Named constants: All nine rates are stored as named
+   constants, for example MAIZE_SHORT and COFFEE_LONG,
+   so a rate can be changed in one place only.
+
+3. Validation order: All three inputs are collected first,
+   in the order crop, bags, weeks, then validated in the
+   same order. This allows test rows 8 and 9 to be entered
+   fully before the error is shown.
+
+4. Invalid input: The error names the wrong input and no
+   storage slip or total is printed, as required.
+
+5. Weeks band: The band of the total weeks sets the rate
+   for every week. The fee is not split across bands.
+
+6. Money: All money is in UGX and codes are entered as
+   whole numbers.
+
+Extensions:
+1. The slip prints the crop name instead of only the code.
+2. The slip prints the weeks band used.
+3. The slip prints the fee per bag for the whole period.
