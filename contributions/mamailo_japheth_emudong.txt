@@ -1,0 +1,29 @@
+Name: Mamailo Japheth Emudong
+Registration number: VU-BSF-2607-4377-DAY
+Group: ICT1202 Coursework 1 - Day Group 29
+
+My contribution:
+- Took part in analysing the GreenHarvest storage fee problem
+  and identifying the inputs, processing and outputs.
+- Helped design the pseudocode, IPO table and flowchart.
+- Helped write and compile the C program in src/storage_fee.c.
+- Tested the program using the group test data (rows 0 to 9)
+  and captured the test screenshots in the tests folder.
+- My personal test row is row 7: Beans, 50 bags, 8 weeks,
+  total storage fee UGX 200,000 (tests/row7_mamailo.png).
+- Helped prepare the README and organise the project folders.
+
+What I learned:
+- How to use selection (if-else) for input validation and
+  for choosing the correct storage rate.
+- How to compile and run a C program using GCC.
+- How to test a program systematically using test data,
+  including boundary and invalid inputs.
+GitHub username: ayanbabra2018-sudo
+
+Commits made by me:
+73eccde Add IPO table for storage fee calculator
+53ed4dd Add pseudocode and flowchart
+7785b85 Add storage fee calculator program
+8e73446 Add test screenshots for all rows
+5b78890 Add README and design decisions
