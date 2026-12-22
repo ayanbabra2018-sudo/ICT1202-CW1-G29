@@ -1,0 +1,66 @@
+GreenHarvest Warehouse Storage Fee Calculator
+GreenHarvest Farmers' Cooperative
+ICT1202 Coursework 1 - Day Group 29
+
+START
+    OUTPUT program name, business name and group number
+    INPUT crop
+    INPUT bags
+    INPUT weeks
+
+    IF crop < 1 OR crop > 3 THEN
+        OUTPUT "Error: Crop category must be 1, 2 or 3."
+    ELSE
+        IF bags < 1 OR bags > 1000 THEN
+            OUTPUT "Error: Number of bags must be 1 to 1000."
+        ELSE
+            IF weeks < 1 OR weeks > 52 THEN
+                OUTPUT "Error: Weeks stored must be 1 to 52."
+            ELSE
+                IF weeks <= 4 THEN
+                    IF crop = 1 THEN
+                        rate = MAIZE_SHORT
+                    ELSE
+                        IF crop = 2 THEN
+                            rate = BEANS_SHORT
+                        ELSE
+                            rate = COFFEE_SHORT
+                        END IF
+                    END IF
+                ELSE
+                    IF weeks <= 12 THEN
+                        IF crop = 1 THEN
+                            rate = MAIZE_MEDIUM
+                        ELSE
+                            IF crop = 2 THEN
+                                rate = BEANS_MEDIUM
+                            ELSE
+                                rate = COFFEE_MEDIUM
+                            END IF
+                        END IF
+                    ELSE
+                        IF crop = 1 THEN
+                            rate = MAIZE_LONG
+                        ELSE
+                            IF crop = 2 THEN
+                                rate = BEANS_LONG
+                            ELSE
+                                rate = COFFEE_LONG
+                            END IF
+                        END IF
+                    END IF
+                END IF
+
+                fee = bags * weeks * rate
+
+                OUTPUT crop name
+                OUTPUT bags
+                OUTPUT weeks
+                OUTPUT weeks band
+                OUTPUT rate
+                OUTPUT fee per bag
+                OUTPUT total storage fee
+            END IF
+        END IF
+    END IF
+END
