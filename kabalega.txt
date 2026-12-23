@@ -1,0 +1,16 @@
+Name: Kabalega Alban
+Registration Number: VU-BBC-2607-5431-DAY
+GitHub Username: KabalegaAlban
+Group: ICT1202-CW1-G29
+Row: 6
+
+My Contribution:
+I tested the GreenHarvest Warehouse Storage Fee Calculator.
+Test Case Row 6:
+Crop: Maize
+Number of bags: 100
+Weeks stored: 52
+Rate: 300 UGX per bag per week
+Expected Total: 100 x 52 x 300 = 1,560,000 UGX
+
+Result: Program output matched expected total. Test PASSED.
