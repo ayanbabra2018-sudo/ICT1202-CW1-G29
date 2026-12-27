@@ -1,0 +1,10 @@
+Name: Kiirya Trever
+Registration number: VU-BSF-2607-3755-DAY
+Group:ICT1202 Coursework 1-Day group29
+My contribution:
+-Ran src\storage_fee.c in onlineGDB and tested row 2:Beans,20 bags, 12 weeks.
+-Expected 120000 UGX from (20*12*500), got 120000 UGX. and the result was a pass.
+-screenshot: tests/row2_trever.png
+What i learned:
+-( the use of onlinegd,how to take screenshots using the windows button)
+Github username: treverkiirya-glitch

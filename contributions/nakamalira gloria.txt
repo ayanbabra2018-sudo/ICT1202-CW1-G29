@@ -1,0 +1,16 @@
+CONTRIBUTION STATEMENT - ICT1202 COURSEWORK 1
+Project: Green harvest warehouse storage fee
+Calculator (Day Group 29, Case 29 Version E)
+
+Name: Nakamalira Gloria
+Registration Number: Vu-BSE-2607-3934-DAY
+GitHub Username: glorianakamalira
+Email: glorianakamalira.gm@gmail.com
+
+
+MY CONTRIBUTION;
+-Contributed to src/ (storage feee calculation source code) by helping define the variables such as crop category, number of bags, weeks stored
+- Committed and pushed my changes and contribution statement to the group GitHub repository using Git Bash
+
+
+24 December 2026.
