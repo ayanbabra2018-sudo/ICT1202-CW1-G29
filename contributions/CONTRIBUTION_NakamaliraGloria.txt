@@ -9,12 +9,13 @@ Email: glorianakamalira.gm@gmail.com
  
 
 
-MY CONTRIBUTION;
--Contributed to src/ (storage feee calculation source code) by helping define the variables such as crop category, number of bags, weeks stored
+WHAT I PRODUCED;
+-Contributed to src/ (storage fee calculation source code) by helping define the variables such as crop category, number of bags, weeks stored
 - Committed and pushed my changes and contribution statement to the group GitHub repository using Git Bash
-- Ran and verified personal test row 4 (Case 29, version E: coffee, 1 bag, 1 week Rate: 900 UGX, Storage fee: 900UGX)
+- Ran and verified personal test row 4 (Case 29, version E: coffee, 1 bag, 1 week Rate: 900 UGX, Storage fee: 900 UGX)
 - Uploaded my row 4 test screenshot (tests/row4_NakamaliraGloria.png)
-Commit IDs
+
+COMMIT IDs
 daa72ef (Add Row 4 personal test screenshot by Nakamalira Gloria)
 23d90e4 (Update contribution statement with Row 4 screenshot)
 6dbd84f (Update contribution statement with Row 4 commit ID
