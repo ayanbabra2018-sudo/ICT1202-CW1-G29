@@ -6,6 +6,7 @@ Name: Nakamalira Gloria
 Registration Number: Vu-BSE-2607-3934-DAY
 GitHub Username: glorianakamalira
 Email: glorianakamalira.gm@gmail.com
+ 
 
 
 MY CONTRIBUTION;
@@ -13,7 +14,10 @@ MY CONTRIBUTION;
 - Committed and pushed my changes and contribution statement to the group GitHub repository using Git Bash
 - Ran and verified personal test row 4 (Case 29, version E: coffee, 1 bag, 1 week Rate: 900 UGX, Storage fee: 900UGX)
 - Uploaded my row 4 test screenshot (tests/row4_NakamaliraGloria.png)
-Commit ID:daa72ef (Add Row 4 personal test screenshot by Nakamalira Gloria)
+Commit IDs
+daa72ef (Add Row 4 personal test screenshot by Nakamalira Gloria)
+23d90e4 (Update contribution statement with Row 4 screenshot)
+6dbd84f (Update contribution statement with Row 4 commit ID
 
 
-24 December 2026.
+29 December 2026.
