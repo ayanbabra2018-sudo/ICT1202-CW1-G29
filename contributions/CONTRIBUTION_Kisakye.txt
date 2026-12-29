@@ -1,0 +1,7 @@
+Name:Kisakye Eria
+Reg.number: VU-BBC-2607-4734-DAY
+Role: Tester
+What i produced:
+-Ran test row 4 and saved the screenshot (tests/row4_Kisakye.png)
+My main commits:
+581777d Add row 4 test screenshot
