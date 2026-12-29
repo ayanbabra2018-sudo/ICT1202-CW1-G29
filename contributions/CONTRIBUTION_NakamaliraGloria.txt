@@ -13,6 +13,7 @@ MY CONTRIBUTION;
 - Committed and pushed my changes and contribution statement to the group GitHub repository using Git Bash
 - Ran and verified personal test row 4 (Case 29, version E: coffee, 1 bag, 1 week Rate: 900 UGX, Storage fee: 900UGX)
 - Uploaded my row 4 test screenshot (tests/row4_NakamaliraGloria.png)
+Commit ID:daa72ef (Add Row 4 personal test screenshot by Nakamalira Gloria)
 
 
 24 December 2026.
