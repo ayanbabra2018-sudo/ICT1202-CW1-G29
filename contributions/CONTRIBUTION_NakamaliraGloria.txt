@@ -11,6 +11,8 @@ Email: glorianakamalira.gm@gmail.com
 MY CONTRIBUTION;
 -Contributed to src/ (storage feee calculation source code) by helping define the variables such as crop category, number of bags, weeks stored
 - Committed and pushed my changes and contribution statement to the group GitHub repository using Git Bash
+- Ran and verified personal test row 4 (Case 29, version E: coffee, 1 bag, 1 week Rate: 900 UGX, Storage fee: 900UGX)
+- Uploaded my row 4 test screenshot (tests/row4_NakamaliraGloria.png)
 
 
 24 December 2026.
