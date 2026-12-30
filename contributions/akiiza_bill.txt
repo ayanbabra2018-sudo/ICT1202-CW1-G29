@@ -1,1 +1,7 @@
-contribution bt Akiiza Bill (billycush77) - Implemented and tested storage slip output.
+FULL Name: Akiiza Bill
+GitHub Username: billycush777
+REG No: VU-BCD-2607-5076-DAY\NGroup Number: G29
+Case: 29 - Produce Buying
+Row Number: 6
+Contribution: Implemented, compiled, and tested the C storage fee slip calculator (main.c) and verified program execution./
+
