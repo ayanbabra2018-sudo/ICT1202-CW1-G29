@@ -1,0 +1,5 @@
+My contribution:
+- Took part in analysing the GreenHarvest storage fee problem
+  and identifying the inputs, processing and outputs.
+  - Helped prepare the README and organise the project folders.
+  * Ran test row 2 (beans, 20 bags, 12 weeks) and checked that the rate was 500 and the storage fee 120,000.
