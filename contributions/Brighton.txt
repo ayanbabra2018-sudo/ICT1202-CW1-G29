@@ -1,0 +1,7 @@
+Name:Galiwango Brighton
+Reg:VU-BBC-2607-5573DAY
+Group number:G29
+Case:produce buying 
+Row number:3
+Github username:treybrighton
+contribution:i did my test and contributionan also learnt something new from my group membersand had a good exprience with work ongithub and gitbash
