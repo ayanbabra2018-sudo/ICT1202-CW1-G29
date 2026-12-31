@@ -54,3 +54,4 @@ Total storage fee = bags x weeks x rate
 12. Nakamalira Gloria - VU-BSE-2607-3934-DAY
 13. Omer Elkhattab Mohamed - VU-BIT-2607-1674-DAY
 14. Galiwango Brighton - VU-BBC-2607-5573-DAY
+15. Rose Nyapal Chuol - VU-BCS-2607-5229-DAY
