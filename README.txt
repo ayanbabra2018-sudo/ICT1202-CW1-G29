@@ -50,3 +50,7 @@ Total storage fee = bags x weeks x rate
 8. Mutebi Gift Matthew - VU-BBC-2607-3670-DAY
 9. Kisakye Eria - VU-BBC-2607-4734-DAY
 10. Ssentongo Muhammad - VU-BCS-2607-2066-DAY
+11. Mugarura Lisa - VU-BBC-2611-2862-DAY
+12. Nakamalira Gloria - VU-BSE-2607-3934-DAY
+13. Omer Elkhattab Mohamed - VU-BIT-2607-1674-DAY
+14. Galiwango Brighton - VU-BBC-2607-5573-DAY
